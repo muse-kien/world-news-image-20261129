@@ -1,1 +1,85 @@
-{"dateline":"Sunday, 29 November 2026","edition":"2026-11-29","sourcesLine":"BBC News · Al Jazeera · Focus Taiwan (CNA) · Associated Press","sourcesNote":"Every story published 29 November 2026","stories":[{"category":"EUROPE","date":"2026-11-29","headline":"Spain votes in a tight general election","source":"BBC News","summary":"Polls open as PM Sánchez seeks re-election, with the far right eyeing its first role in government in 50 years."},{"category":"MIDDLE EAST","date":"2026-11-29","headline":"Netanyahu, Eisenkot open talks to break deadlock","source":"BBC News","summary":"Caretaker PM Netanyahu meets PM-designate Gadi Eisenkot, who has a week to form a government."},{"category":"ASIA","date":"2026-11-29","headline":"Taiwan's ruling DPP doubles its local seats","source":"Al Jazeera","summary":"The DPP wins 10 of 22 mayoral and county races — its best result in a decade — while the KMT holds Taipei."},{"category":"ASIA","date":"2026-11-29","headline":"Myanmar jets kill dozens at a wedding and a school","source":"BBC News","summary":"At least 21 die at a wedding in Shan state and dozens more at a school in Magway, opposition groups say."},{"category":"WORLD","date":"2026-11-29","headline":"Zelensky: Libya strike was not coordinated with allies","source":"Associated Press","summary":"Kyiv says the sinking of the Russian corvette Merkury off Benghazi was not agreed with European partners."},{"category":"CULTURE","date":"2026-11-29","headline":"Beach Boys co-founder Mike Love dies at 85","source":"BBC News","summary":"Love, who co-founded the band in 1961 and co-wrote many of its biggest hits, dies aged 85."}],"title":"World News"}
+{
+  "dateline": "Sunday, 29 November 2026",
+  "edition": "2026-11-29",
+  "sourcesLine": "BBC News · Al Jazeera · Focus Taiwan (CNA) · Associated Press · NBC Sports · Reuters · Myriad Ledger",
+  "sourcesNote": "Every item published 29 November 2026 and verified in two or more outlets",
+  "stories": [
+    {
+      "category": "EUROPE",
+      "date": "2026-11-29",
+      "headline": "Spain votes in a tight general election",
+      "source": "BBC News",
+      "summary": "Polls open as PM Sánchez seeks re-election, with the far right eyeing its first role in government in 50 years."
+    },
+    {
+      "category": "MIDDLE EAST",
+      "date": "2026-11-29",
+      "headline": "Netanyahu, Eisenkot open talks to break deadlock",
+      "source": "BBC News",
+      "summary": "Caretaker PM Netanyahu meets PM-designate Gadi Eisenkot, who has a week to form a government."
+    },
+    {
+      "category": "ASIA",
+      "date": "2026-11-29",
+      "headline": "Taiwan's ruling DPP doubles its local seats",
+      "source": "Al Jazeera",
+      "summary": "The DPP wins 10 of 22 mayoral and county races — its best result in a decade — while the KMT holds Taipei."
+    },
+    {
+      "category": "ASIA",
+      "date": "2026-11-29",
+      "headline": "Myanmar jets kill dozens at a wedding and a school",
+      "source": "BBC News",
+      "summary": "At least 21 die at a wedding in Shan state and dozens more at a school in Magway, opposition groups say."
+    },
+    {
+      "category": "WORLD",
+      "date": "2026-11-29",
+      "headline": "Zelensky: Libya strike was not coordinated with allies",
+      "source": "Associated Press",
+      "summary": "Kyiv says the sinking of the Russian corvette Merkury off Benghazi was not agreed with European partners."
+    },
+    {
+      "category": "CULTURE",
+      "date": "2026-11-29",
+      "headline": "Beach Boys co-founder Mike Love dies at 85",
+      "source": "BBC News",
+      "summary": "Love, who co-founded the band in 1961 and co-wrote many of its biggest hits, dies aged 85."
+    }
+  ],
+  "title": "World News",
+  "briefs": [
+    {
+      "category": "SPORT",
+      "headline": "Arsenal fight back twice to draw 2-2 with City",
+      "text": "Timber scores in the 83rd minute as Arsenal twice come from behind to draw 2-2 with Man City.",
+      "source": "NBC Sports",
+      "verifiedWith": "Al Jazeera",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "MARKETS",
+      "headline": "S&P 500 posts best week since April 2025",
+      "text": "The S&P 500 gains 5.6% in the Thanksgiving week, closing Friday at 7,297.49 as AI stocks rebound.",
+      "source": "Myriad Ledger",
+      "verifiedWith": "The Boom Bust",
+      "date": "2026-11-29"
+    },
+    {
+      "category": "TECH",
+      "headline": "Shenzhou-23 undocks, heads back to Earth",
+      "text": "Three crew, incl. Pakistan's first astronaut Zeeshan Ali, leave Tiangong for a 5.5-hour return.",
+      "source": "Reuters",
+      "verifiedWith": "Space.com",
+      "date": "2026-11-29"
+    }
+  ],
+  "ticker": [
+    "DPP WINS 10 OF 22 LOCAL RACES",
+    "21+ DEAD IN SHAN STATE STRIKE",
+    "ARSENAL 2-2 MAN CITY AT THE EMIRATES",
+    "S&P 500 +5.6% — BEST WEEK SINCE APRIL 2025",
+    "SHENZHOU-23 CREW HEADS HOME",
+    "MIKE LOVE 1941–2026"
+  ]
+}

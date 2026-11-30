@@ -43,6 +43,42 @@ test("stories file: six stories, all dated 29 November 2026 with a named source"
   assert.ok(sources.size >= 3, "stories should come from at least three outlets");
 });
 
+test("briefs: three double-sourced briefs, all dated 29 November 2026", () => {
+  const data = JSON.parse(
+    readFileSync(join(root, "data", `stories-${EDITION}.json`), "utf8"),
+  );
+  assert.ok(Array.isArray(data.briefs), "data file must carry a briefs array");
+  assert.equal(data.briefs.length, 3);
+  for (const brief of data.briefs) {
+    assert.equal(typeof brief.category, "string");
+    assert.ok(brief.category.length > 0, "brief category must be set");
+    assert.equal(typeof brief.headline, "string");
+    assert.ok(brief.headline.length > 0, "brief headline must be set");
+    assert.ok(brief.headline.length <= 48, `brief headline too long: ${brief.headline}`);
+    assert.equal(typeof brief.text, "string");
+    assert.ok(brief.text.length > 0, "brief text must be set");
+    assert.ok(brief.text.length <= 110, `brief text too long: ${brief.text}`);
+    assert.equal(typeof brief.source, "string");
+    assert.ok(brief.source.length > 0, "every brief names its primary source outlet");
+    assert.equal(typeof brief.verifiedWith, "string");
+    assert.ok(brief.verifiedWith.length > 0, "every brief names a second confirming outlet");
+    assert.notEqual(brief.verifiedWith, brief.source, "confirming outlet must differ from the primary source");
+    assert.equal(brief.date, EDITION, `brief must be dated ${EDITION}: ${brief.headline}`);
+  }
+});
+
+test("ticker: four to six short datapoints drawn from the day's items", () => {
+  const data = JSON.parse(
+    readFileSync(join(root, "data", `stories-${EDITION}.json`), "utf8"),
+  );
+  assert.ok(Array.isArray(data.ticker), "data file must carry a ticker array");
+  assert.ok(data.ticker.length >= 4 && data.ticker.length <= 6, "ticker must hold 4-6 items");
+  for (const item of data.ticker) {
+    assert.equal(typeof item, "string");
+    assert.ok(item.length > 0 && item.length <= 48, `ticker item must be short: ${item}`);
+  }
+});
+
 test("image.png: a whole PNG, 1024 by 1024, under 1 MiB", () => {
   const path = join(root, "image.png");
   assert.ok(existsSync(path), "image.png must exist next to main.ts");
